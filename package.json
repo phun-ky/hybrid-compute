@@ -97,13 +97,13 @@
     "cobertura": "^1.0.3",
     "eslint": "^10.0.0",
     "eslint-config-phun-ky": "^3.0.2",
-    "fast-check": "^4.10.2",
+    "fast-check": "^4.11.0",
     "git-cz": "^4.9.0",
     "glob-bin": "^1.0.0",
     "globals": "^17.6.0",
     "prettier": "^3.8.3",
     "publint": "^0.3.25",
-    "release-it": "^21.1.2",
+    "release-it": "^21.1.3",
     "remark-github": "^12.0.0",
     "remark-toc": "^9.0.0",
     "semver": "^7.8.6",
@@ -119,7 +119,7 @@
     "typescript": "^6.0.3",
     "unified-prettier": "^2.0.1",
     "vitepress": "^1.6.4",
-    "vitepress-plugin-group-icons": "^1.8.1"
+    "vitepress-plugin-group-icons": "^1.8.2"
   },
   "engines": {
     "node": ">=22.0.0",
